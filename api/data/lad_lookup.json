@@ -456,7 +456,7 @@
     "scraper_id": "cherwell",
     "url": "https://www.cherwell.gov.uk",
     "govuk_url": "https://www.cherwell.gov.uk/info/10/rubbish-and-recycling",
-    "working": true
+    "working": false
   },
   "E06000049": {
     "name": "Cheshire East",
@@ -542,7 +542,7 @@
     "scraper_id": "cotswold",
     "url": "https://www.cotswold.gov.uk/",
     "govuk_url": "https://www.cotswold.gov.uk/bins-and-recycling/check-your-collection-day/",
-    "working": true
+    "working": false
   },
   "E06000047": {
     "name": "County Durham",
@@ -726,7 +726,7 @@
     "scraper_id": "east_lindsey",
     "url": "https://www.e-lindsey.gov.uk/mywastecollections",
     "govuk_url": "https://www.e-lindsey.gov.uk/mywastecollections",
-    "working": false
+    "working": true
   },
   "S12000010": {
     "name": "East Lothian",
@@ -873,7 +873,7 @@
     "scraper_id": "forest_of_dean",
     "url": "https://www.fdean.gov.uk/",
     "govuk_url": "https://www.fdean.gov.uk/residents/bins-recycling/",
-    "working": true
+    "working": false
   },
   "E07000119": {
     "name": "Fylde",
@@ -931,7 +931,7 @@
     "scraper_id": "great_yarmouth",
     "url": "https://myaccount.great-yarmouth.gov.uk/find-my-waste-collection-days",
     "govuk_url": "http://www.great-yarmouth.gov.uk/rubbish-and-recycling",
-    "working": true
+    "working": false
   },
   "E09000011": {
     "name": "Greenwich",
@@ -1038,7 +1038,7 @@
     "scraper_id": "havering",
     "url": "https://www.havering.gov.uk/",
     "govuk_url": "https://www.havering.gov.uk/info/20003/rubbish_and_recycling",
-    "working": true
+    "working": false
   },
   "E06000019": {
     "name": "Herefordshire, County of",
@@ -1161,7 +1161,7 @@
     "scraper_id": "kensington_and_chelsea",
     "url": "https://www.rbkc.gov.uk/bins-and-recycling",
     "govuk_url": "https://www.rbkc.gov.uk/bins-and-recycling",
-    "working": true
+    "working": false
   },
   "E07000146": {
     "name": "King's Lynn and West Norfolk",
@@ -1427,7 +1427,7 @@
     "scraper_id": "neath_port_talbot",
     "url": "https://www.npt.gov.uk/",
     "govuk_url": "http://www.npt.gov.uk/default.aspx?page=7263",
-    "working": false
+    "working": true
   },
   "E07000091": {
     "name": "New Forest",
@@ -1914,7 +1914,7 @@
     "scraper_id": "south_ayrshire",
     "url": "https://www.south-ayrshire.gov.uk",
     "govuk_url": "http://www.south-ayrshire.gov.uk/bin-day/",
-    "working": true
+    "working": false
   },
   "E07000012": {
     "name": "South Cambridgeshire",
@@ -2084,7 +2084,7 @@
     "scraper_id": "stockton_on_tees",
     "url": "https://www.stockton.gov.uk/",
     "govuk_url": "https://www.stockton.gov.uk/bins-rubbish-and-recycling",
-    "working": true
+    "working": false
   },
   "E06000021": {
     "name": "Stoke-on-Trent",
@@ -2308,7 +2308,7 @@
     "scraper_id": "walsall",
     "url": "https://www.walsall.gov.uk/",
     "govuk_url": "https://go.walsall.gov.uk/bins/check_your_bin_collection_dates",
-    "working": true
+    "working": false
   },
   "E09000031": {
     "name": "Waltham Forest",
@@ -2420,7 +2420,7 @@
     "scraper_id": "west_oxfordshire",
     "url": "https://westoxon.gov.uk/",
     "govuk_url": "https://www.westoxon.gov.uk/report/",
-    "working": true
+    "working": false
   },
   "E07000245": {
     "name": "West Suffolk",
