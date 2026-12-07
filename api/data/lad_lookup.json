@@ -214,7 +214,7 @@
     "scraper_id": "boston",
     "url": "https://www.boston.gov.uk/article/27449/Your-Waste-Collections",
     "govuk_url": "https://www.mybostonuk.com/find-your-bin-day/",
-    "working": false
+    "working": true
   },
   "E06000058": {
     "name": "Bournemouth, Christchurch and Poole",
@@ -263,7 +263,7 @@
     "scraper_id": "brentwood",
     "url": "https://www.brentwood.gov.uk/collection-day",
     "govuk_url": "http://www.brentwood.gov.uk/index.php?cid=2715",
-    "working": false
+    "working": true
   },
   "W06000013": {
     "name": "Bridgend",
@@ -726,7 +726,7 @@
     "scraper_id": "east_lindsey",
     "url": "https://www.e-lindsey.gov.uk/mywastecollections",
     "govuk_url": "https://www.e-lindsey.gov.uk/mywastecollections",
-    "working": true
+    "working": false
   },
   "S12000010": {
     "name": "East Lothian",
@@ -838,7 +838,7 @@
     "scraper_id": "fenland",
     "url": "https://www.fenland.gov.uk/",
     "govuk_url": "http://www.fenland.gov.uk/findyournearest",
-    "working": false
+    "working": true
   },
   "N09000006": {
     "name": "Fermanagh and Omagh",
@@ -1161,7 +1161,7 @@
     "scraper_id": "kensington_and_chelsea",
     "url": "https://www.rbkc.gov.uk/bins-and-recycling",
     "govuk_url": "https://www.rbkc.gov.uk/bins-and-recycling",
-    "working": false
+    "working": true
   },
   "E07000146": {
     "name": "King's Lynn and West Norfolk",
@@ -1329,7 +1329,7 @@
     "scraper_id": "merthyr_tydfil",
     "url": "https://www.merthyr.gov.uk",
     "govuk_url": null,
-    "working": true
+    "working": false
   },
   "E09000024": {
     "name": "Merton",
@@ -1476,7 +1476,7 @@
     "scraper_id": "newry",
     "url": "https://www.newrymournedown.org/weekly-bin-collection-and-calendar",
     "govuk_url": "http://www.newrymournedown.org/bin-collection-information-and-calendar",
-    "working": true
+    "working": false
   },
   "S12000021": {
     "name": "North Ayrshire",
@@ -1914,7 +1914,7 @@
     "scraper_id": "south_ayrshire",
     "url": "https://www.south-ayrshire.gov.uk",
     "govuk_url": "http://www.south-ayrshire.gov.uk/bin-day/",
-    "working": false
+    "working": true
   },
   "E07000012": {
     "name": "South Cambridgeshire",
@@ -2084,7 +2084,7 @@
     "scraper_id": "stockton_on_tees",
     "url": "https://www.stockton.gov.uk/",
     "govuk_url": "https://www.stockton.gov.uk/bins-rubbish-and-recycling",
-    "working": false
+    "working": true
   },
   "E06000021": {
     "name": "Stoke-on-Trent",
@@ -2112,7 +2112,7 @@
     "scraper_id": "sunderland",
     "url": "https://www.sunderland.gov.uk/",
     "govuk_url": "http://www.sunderland.gov.uk/bindays",
-    "working": false
+    "working": true
   },
   "E07000214": {
     "name": "Surrey Heath",
@@ -2308,7 +2308,7 @@
     "scraper_id": "walsall",
     "url": "https://www.walsall.gov.uk/",
     "govuk_url": "https://go.walsall.gov.uk/bins/check_your_bin_collection_dates",
-    "working": false
+    "working": true
   },
   "E09000031": {
     "name": "Waltham Forest",

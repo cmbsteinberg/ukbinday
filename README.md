@@ -20,12 +20,12 @@ config:
 ---
 sankey-beta
 
-"Councils","Bin dates",316
+"Councils","Bin dates",321
 "Councils","Deeplink (no scraper possible)",14
-"Councils","Broken (being fixed)",31
+"Councils","Broken (being fixed)",26
 ```
 
-Of 361 councils, 316 return bin dates. The other 45 send users to the council's own bin-day page:
+Of 361 councils, 321 return bin dates. The other 40 send users to the council's own bin-day page:
 
 **Deeplinked by design (14)**: the council's lookup can't be scraped.
 
@@ -46,39 +46,34 @@ Of 361 councils, 316 return bin dates. The other 45 send users to the council's 
 | Rutland | bin lookup behind Salesforce MyAccount login wall, no guest flow |
 | Southampton | whole domain behind Incapsula, 403 on all server-side fingerprints, no alternate API |
 
-**Broken (31)**: a scraper exists but failed the last live run, usually because the council's site is down.
+**Broken (26)**: a scraper exists but failed the last live run, usually because the council's site is down.
 
 | Council | Last run |
 |---|---|
-| Boston | broken / upstream_error |
-| Brentwood | broken / upstream_error |
 | Chelmsford | broken / upstream_error |
 | Cherwell | broken / empty |
-| Chichester | broken / upstream_error |
+| Chichester | broken / fixture passes, sampled fails: upstream_error |
 | Clackmannanshire | broken / input_rejected |
 | Cotswold | broken / upstream_error |
 | Doncaster | broken / upstream_error |
 | East Hampshire | broken / upstream_error |
 | East Hertfordshire | broken / upstream_error |
+| East Lindsey | broken / input_rejected |
 | Eastleigh | broken / upstream_error |
 | Enfield | broken / upstream_error |
-| Fenland | broken / upstream_error |
 | Forest of Dean | broken / input_rejected,upstream_error |
-| Gateshead | broken / upstream_error |
+| Gateshead | broken / fixture passes, sampled fails: empty,upstream_error |
 | Great Yarmouth | broken / upstream_error |
 | Havering | broken / upstream_error |
-| Kensington and Chelsea | broken / fixture passes, sampled fails: upstream_error |
+| Merthyr Tydfil | broken / upstream_error |
+| Newry, Mourne and Down | broken / upstream_error |
 | Rhondda Cynon Taf | broken / empty |
 | Ribble Valley | broken / upstream_error |
 | Sevenoaks | broken / upstream_error |
-| South Ayrshire | broken / fixture passes, sampled fails: upstream_error |
 | South Hams | broken / upstream_error |
-| Stockton-on-Tees | broken / upstream_error |
-| Sunderland | broken / upstream_error |
 | Swale | broken / upstream_error |
 | Swansea | broken / upstream_error |
 | Teignbridge | broken / upstream_error |
-| Walsall | broken / fixture passes, sampled fails: upstream_error |
 | West Oxfordshire | broken / upstream_error |
 | Wolverhampton | broken / empty |
 <!-- coverage:end -->
