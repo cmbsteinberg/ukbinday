@@ -179,7 +179,7 @@
     "scraper_id": "blackburn_with_darwen",
     "url": "https://blackburn.gov.uk/",
     "govuk_url": "https://www.blackburn.gov.uk/waste-and-recycling/bins",
-    "working": true
+    "working": false
   },
   "E06000009": {
     "name": "Blackpool",
@@ -193,7 +193,7 @@
     "scraper_id": "blaenau_gwent",
     "url": "https://www.blaenau-gwent.gov.uk/",
     "govuk_url": "https://www.blaenau-gwent.gov.uk/en/resident/waste-recycling/",
-    "working": true
+    "working": false
   },
   "E07000033": {
     "name": "Bolsover",
@@ -328,14 +328,14 @@
     "scraper_id": "buckinghamshire",
     "url": "https://www.buckinghamshire.gov.uk/waste-and-recycling/bin-collections/find-out-when-its-your-bin-collection/",
     "govuk_url": "https://www.buckinghamshire.gov.uk/waste-and-recycling/",
-    "working": true
+    "working": false
   },
   "E07000117": {
     "name": "Burnley",
     "scraper_id": "burnley",
     "url": "https://burnley.gov.uk",
     "govuk_url": "https://www.burnley.gov.uk/residents/streetscene/recycling-and-waste",
-    "working": true
+    "working": false
   },
   "E08000002": {
     "name": "Bury",
@@ -377,14 +377,14 @@
     "scraper_id": "cannock_chase",
     "url": "https://www.cannockchasedc.gov.uk",
     "govuk_url": "http://www.cannockchasedc.gov.uk/residents/waste-collection-check-your-dates",
-    "working": true
+    "working": false
   },
   "E07000106": {
     "name": "Canterbury",
     "scraper_id": "canterbury",
     "url": "https://canterbury.gov.uk",
     "govuk_url": "https://www.canterbury.gov.uk/bin-collections",
-    "working": true
+    "working": false
   },
   "W06000015": {
     "name": "Cardiff",
@@ -484,7 +484,7 @@
     "scraper_id": "chichester",
     "url": "https://www.chichester.gov.uk/checkyourbinday",
     "govuk_url": "http://www.chichester.gov.uk/wastecollectioncalendar",
-    "working": false
+    "working": true
   },
   "E07000118": {
     "name": "Chorley",
@@ -803,7 +803,7 @@
     "scraper_id": "epsom_and_ewell",
     "url": "https://www.epsom-ewell.gov.uk/",
     "govuk_url": "https://www.epsom-ewell.gov.uk/residents/recycling-and-waste",
-    "working": true
+    "working": false
   },
   "E07000036": {
     "name": "Erewash",
@@ -838,7 +838,7 @@
     "scraper_id": "fenland",
     "url": "https://www.fenland.gov.uk/",
     "govuk_url": "http://www.fenland.gov.uk/findyournearest",
-    "working": true
+    "working": false
   },
   "N09000006": {
     "name": "Fermanagh and Omagh",
@@ -896,7 +896,7 @@
     "scraper_id": "gedling",
     "url": "https://waste.digital.gedling.gov.uk/w/webpage/bin-collections",
     "govuk_url": "https://www.gedling.gov.uk/rubbish/",
-    "working": true
+    "working": false
   },
   "S12000049": {
     "name": "Glasgow City",
@@ -931,7 +931,7 @@
     "scraper_id": "great_yarmouth",
     "url": "https://myaccount.great-yarmouth.gov.uk/find-my-waste-collection-days",
     "govuk_url": "http://www.great-yarmouth.gov.uk/rubbish-and-recycling",
-    "working": false
+    "working": true
   },
   "E09000011": {
     "name": "Greenwich",
@@ -975,7 +975,7 @@
     "scraper_id": "hammersmith_and_fulham",
     "url": "https://www.lbhf.gov.uk/",
     "govuk_url": "https://www.lbhf.gov.uk/recycling-and-rubbish/rubbish-non-recyclables",
-    "working": true
+    "working": false
   },
   "E07000131": {
     "name": "Harborough",
@@ -1108,7 +1108,7 @@
     "scraper_id": "hyndburn",
     "url": "https://www.hyndburnbc.gov.uk/",
     "govuk_url": "http://ww2.hyndburnbc.gov.uk/ListAccounts.aspx",
-    "working": true
+    "working": false
   },
   "S12000018": {
     "name": "Inverclyde",
@@ -1308,7 +1308,7 @@
     "scraper_id": "mansfield",
     "url": "https://mansfield.gov.uk",
     "govuk_url": "https://www.mansfield.gov.uk/bins-recycling",
-    "working": true
+    "working": false
   },
   "E06000035": {
     "name": "Medway",
@@ -1329,7 +1329,7 @@
     "scraper_id": "merthyr_tydfil",
     "url": "https://www.merthyr.gov.uk",
     "govuk_url": null,
-    "working": false
+    "working": true
   },
   "E09000024": {
     "name": "Merton",
@@ -1469,7 +1469,7 @@
     "scraper_id": "newport",
     "url": "https://www.newport.gov.uk/",
     "govuk_url": "http://www.newport.gov.uk/en/Waste-Recycling/Bin-collection-days.aspx",
-    "working": true
+    "working": false
   },
   "N09000010": {
     "name": "Newry, Mourne and Down",
@@ -1604,7 +1604,7 @@
     "scraper_id": "nottingham",
     "url": "https://nottinghamcity.gov.uk",
     "govuk_url": "http://www.nottinghamcity.gov.uk/bin-and-rubbish-collections/check-my-bin-collection-day/",
-    "working": true
+    "working": false
   },
   "E07000219": {
     "name": "Nuneaton and Bedworth",
@@ -1886,7 +1886,7 @@
     "scraper_id": "shropshire",
     "url": "https://shropshire.gov.uk",
     "govuk_url": "https://www.shropshire.gov.uk/recycling-and-rubbish/what-to-do-with/your-collection-service/",
-    "working": true
+    "working": false
   },
   "E06000039": {
     "name": "Slough",
@@ -1907,7 +1907,7 @@
     "scraper_id": "somerset",
     "url": "https://www.somerset.gov.uk/",
     "govuk_url": null,
-    "working": true
+    "working": false
   },
   "S12000028": {
     "name": "South Ayrshire",
@@ -2084,7 +2084,7 @@
     "scraper_id": "stockton_on_tees",
     "url": "https://www.stockton.gov.uk/",
     "govuk_url": "https://www.stockton.gov.uk/bins-rubbish-and-recycling",
-    "working": true
+    "working": false
   },
   "E06000021": {
     "name": "Stoke-on-Trent",
@@ -2112,7 +2112,7 @@
     "scraper_id": "sunderland",
     "url": "https://www.sunderland.gov.uk/",
     "govuk_url": "http://www.sunderland.gov.uk/bindays",
-    "working": true
+    "working": false
   },
   "E07000214": {
     "name": "Surrey Heath",
@@ -2196,7 +2196,7 @@
     "scraper_id": "test_valley",
     "url": "https://www.testvalley.gov.uk/",
     "govuk_url": "http://www.testvalley.gov.uk/",
-    "working": true
+    "working": false
   },
   "E07000083": {
     "name": "Tewkesbury",
@@ -2245,7 +2245,7 @@
     "scraper_id": "torfaen",
     "url": "https://www.torfaen.gov.uk/",
     "govuk_url": "http://www.torfaen.gov.uk/en/RubbishAndRecycling/Householdwaste-rubbishcollections/Bin-Collection-Days.aspx",
-    "working": true
+    "working": false
   },
   "E07000046": {
     "name": "Torridge",
@@ -2308,7 +2308,7 @@
     "scraper_id": "walsall",
     "url": "https://www.walsall.gov.uk/",
     "govuk_url": "https://go.walsall.gov.uk/bins/check_your_bin_collection_dates",
-    "working": true
+    "working": false
   },
   "E09000031": {
     "name": "Waltham Forest",
@@ -2448,7 +2448,7 @@
     "scraper_id": "wigan",
     "url": "https://wigan.gov.uk",
     "govuk_url": "https://apps.wigan.gov.uk/MyNeighbourhood/",
-    "working": true
+    "working": false
   },
   "E06000054": {
     "name": "Wiltshire",
@@ -2462,7 +2462,7 @@
     "scraper_id": "winchester",
     "url": "https://www.winchester.gov.uk",
     "govuk_url": "http://www.winchester.gov.uk/bins",
-    "working": true
+    "working": false
   },
   "E06000040": {
     "name": "Windsor and Maidenhead",
